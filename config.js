@@ -5,7 +5,7 @@
     apiBaseUrl: local ? '/api/v1' : 'https://api.ry993.shop/api/v1',
     assetOrigin: local ? '' : 'https://api.ry993.shop',
     siteKind: 'mobile',
-    pcSiteUrl: 'https://hkexp.z11.web.core.windows.net',
-    mobileSiteUrl: 'https://hkexh.z11.web.core.windows.net',
+    pcSiteUrl: 'https://ubs-ajiqc.ondigitalocean.app',
+    mobileSiteUrl: 'https://ubs-ajiqc.ondigitalocean.app',
   }
 })()
